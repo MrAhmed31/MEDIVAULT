@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "umHhZWxYOOTYsOLWr3yDjDzGwik85FyPJttV0CdZJcM=",
+  "Source": "server",
+  "BasePath": "_content/server",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "server\\wwwroot",
+      "Source": "server",
+      "ContentRoot": "D:\\MediVault\\server\\wwwroot\\",
+      "BasePath": "_content/server",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\MediVault\\server\\wwwroot\\uploads\\0ec48178-132a-458a-b5e8-3407d917065d.pdf",
+      "SourceId": "server",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\MediVault\\server\\wwwroot\\",
+      "BasePath": "_content/server",
+      "RelativePath": "uploads/0ec48178-132a-458a-b5e8-3407d917065d.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\0ec48178-132a-458a-b5e8-3407d917065d.pdf"
+    },
+    {
+      "Identity": "D:\\MediVault\\server\\wwwroot\\uploads\\5576deab-c6fe-493f-8096-ea0a243b262f.pdf",
+      "SourceId": "server",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\MediVault\\server\\wwwroot\\",
+      "BasePath": "_content/server",
+      "RelativePath": "uploads/5576deab-c6fe-493f-8096-ea0a243b262f.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\5576deab-c6fe-493f-8096-ea0a243b262f.pdf"
+    },
+    {
+      "Identity": "D:\\MediVault\\server\\wwwroot\\uploads\\861ddf06-e40c-4d73-8c1d-d9ef77e8c5b9.pdf",
+      "SourceId": "server",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\MediVault\\server\\wwwroot\\",
+      "BasePath": "_content/server",
+      "RelativePath": "uploads/861ddf06-e40c-4d73-8c1d-d9ef77e8c5b9.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\861ddf06-e40c-4d73-8c1d-d9ef77e8c5b9.pdf"
+    }
+  ]
+}
